@@ -1,0 +1,6 @@
+name: webhook-test-simulator-api
+description: "webhook 통합 테스트를 위해 실제 플랫폼 이벤트 형식으로 mock 페이로드 자동 생성 및 재전송"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
